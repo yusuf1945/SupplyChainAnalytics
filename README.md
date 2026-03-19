@@ -84,8 +84,8 @@ Loaded datasets using Pandas and verified structure with `.info()` and `.head()`
 
 ## 📎 Author
 
-Zeeshan Sayeed 
-📧 Email: zeeshansayeedindia@gmail.com 
+Md Yusuful Haque 
+📧 Email: yusufhaque2020@gmail.com 
 
 ---
 
